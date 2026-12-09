@@ -27,6 +27,28 @@ Estudiante de **DAM**, titulado en **Sistemas Microinformáticos y Redes** y cre
 
 <table>
   <tr>
+    <td align="center" width="120"><a href="https://github.com/ItzAbra26/milight-dashboard"><img src="./assets/milight-dashboard.png" width="88" height="88" alt="Logo de Mi-Light Dashboard" /></a></td>
+    <td>
+      <h3>Mi-Light Dashboard · Iluminación desde Windows</h3>
+      <p>Control de luces Mi-Light mediante <b>ESP32 y radio RF</b>: conexiones guardadas, escenas y luces que reaccionan a la música y las palmas.</p>
+      <p><b>C# · .NET · WPF · ESP32</b><br /><a href="https://github.com/ItzAbra26/milight-dashboard"><b>Explora el proyecto →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="120"><a href="https://github.com/ItzAbra26/blender-bridge-mcp"><img src="./assets/blender-bridge.jpg" width="88" alt="Diorama creado en Blender con Blender Bridge MCP" /></a></td>
+    <td>
+      <h3>Blender Bridge MCP · De la idea a la escena 3D</h3>
+      <p>Servidor <b>MCP y complemento para Blender</b> que conectan asistentes de IA con la creación de escenas, importación de recursos y animación en tiempo real.</p>
+      <p><b>Python · MCP · Blender</b><br /><a href="https://github.com/ItzAbra26/blender-bridge-mcp"><b>Explora el proyecto →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td align="center" width="120"><a href="https://github.com/ItzAbra26/canvas-telegram-assistant"><img src="./assets/canvas-bot.png" width="88" height="88" alt="Canvas Telegram Assistant" /></a></td>
     <td>
       <h3>Canvas Assistant · Tu clase, en Telegram</h3>
